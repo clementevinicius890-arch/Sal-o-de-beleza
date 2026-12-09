@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BarberPro — Barbearia com agenda online</title>
+  <meta name="description" content="Escolha o corte, veja os horários livres e pague adiantado, metade ou na hora. Projeto de estudo em HTML, CSS e JavaScript puro.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Arquivo 2 de 3 -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Acessibilidade: atalho para quem navega pelo teclado -->
+  <a class="skip" href="#view">Ir para o conteúdo principal</a>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">✂</span>
+        <span class="brand-text">
+          <strong>BarberPro</strong>
+          <small>gestão de agenda</small>
+        </span>
+      </a>
+
+      <nav class="topnav" aria-label="Navegação principal">
+        <a href="#/">Início</a>
+        <a href="#/cortes">Cortes</a>
+        <a href="#/tutorial">Tutorial</a>
+      </nav>
+
+      <div class="topbar-actions" id="topbar-actions"></div>
+    </div>
+  </header>
+
+  <!-- ================= CONTEÚDO ================= -->
+  <main id="view" class="view" role="main" tabindex="-1"></main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="brand-footer">BarberPro</p>
+        <p class="footer-note">Barbearia · beleza e bem-estar. Agenda online para clientes e equipe.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="#/cortes">Catálogo de cortes</a>
+        <a href="#/tutorial">Tutorial</a>
+        <a href="#/entrar/cliente">Área do cliente</a>
+        <a href="#/entrar/equipe">Área da equipe</a>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <span>Projeto de estudo · HTML + CSS + JavaScript puro</span>
+      <span>Dados salvos no seu navegador (localStorage)</span>
+    </div>
+  </footer>
+
+  <!-- Acessibilidade: tradutor de Libras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    if (window.VLibras) new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <!-- Arquivo 3 de 3 -->
+  <script src="script.js"></script>
+</body>
+</html>
